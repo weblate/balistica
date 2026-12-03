@@ -1,0 +1,536 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the balistica package.
+# Daniel Nylander <po@danielnylander.se>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: balistica\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-11-17 08:37-0300\n"
+"PO-Revision-Date: 2026-11-30 15:18+0000\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"Language-Team: Swedish <https://translate.fedoraproject.org/projects/"
+"balistica/master/sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#: src/BalisticaApplication.vala:114
+msgid "Drag"
+msgstr "Luftmotstånd"
+
+#: src/BalisticaApplication.vala:115
+msgid "Twist"
+msgstr "Stigning"
+
+#: src/BalisticaApplication.vala:116
+msgid "Stability"
+msgstr "Stabilitet"
+
+#. The user may have already created the directory, so don't throw EXISTS.
+#: src/BalisticaApplication.vala:132
+msgid "Failed to create XDG directory "
+msgstr "Det gick inte att skapa XDG-katalogen "
+
+#: src/BalisticaApplication.vala:181
+msgid "Error showing help"
+msgstr "Det gick inte att visa hjälpen"
+
+#: src/BalisticaApplication.vala:201
+msgid "An open source external ballistics calculator."
+msgstr "En ballistikkalkylator för yttre ballistik med öppen källkod."
+
+#: src/BalisticaApplication.vala:202
+msgid "Copyright © 2012-2018 Steven Oliver"
+msgstr "Copyright © 2012–2018 Steven Oliver"
+
+#: src/DragBox.vala:123
+msgid "Range"
+msgstr "Avstånd"
+
+#: src/DragBox.vala:124
+msgid "Drop Inches"
+msgstr "Kulfall i tum"
+
+#: src/DragBox.vala:125
+msgid "Drop MOA"
+msgstr "Kulfall i MOA"
+
+#: src/DragBox.vala:126
+msgid "Velocity"
+msgstr "Hastighet"
+
+#: src/DragBox.vala:127
+msgid "Energy"
+msgstr "Energi"
+
+#: src/DragBox.vala:128
+msgid "Drift"
+msgstr "Vindavdrift"
+
+#: src/DragBox.vala:129
+msgid "Windage MOA"
+msgstr "Vindavdrift i MOA"
+
+#: src/DragBox.vala:130
+msgid "Time"
+msgstr "Tid"
+
+#. Name used to store the calculation
+#. Ballistic cofficient
+#. Initial velocity (ft/s)
+#. Sight height over bore (inches)
+#. Projectile weight (grains)
+#. Shooting Angle (degrees)
+#. Zero range of the rifle (yards)
+#. Wind speed (mph)
+#. Wind angle (0=headwind, 90=right-to-left, 180=tailwind, 270/-90=left-to-right)
+#. It doesn't make sense for any of the following variables
+#. to be zero
+#: src/DragBox.vala:230
+msgid "Drag Coefficient must be a positive value greater than 0"
+msgstr "Luftmotståndskoefficienten måste vara ett positivt värde större än 0"
+
+#: src/DragBox.vala:235
+msgid "Initial Velocity must be a positive value greater than 0"
+msgstr "Utgångshastigheten måste vara ett positivt värde större än 0"
+
+#: src/DragBox.vala:240
+msgid "Sight Height over Bore must be a positive value greater than 0"
+msgstr "Siktets höjd över loppet måste vara ett positivt värde större än 0"
+
+#: src/DragBox.vala:245
+msgid "Projectile Weight must be a positive value greater than 0"
+msgstr "Projektilens vikt måste vara ett positivt värde större än 0"
+
+#: src/DragBox.vala:250
+msgid "Zero Range must be a positive value greater than 0"
+msgstr "Inskjutningsavstånd måste vara ett positivt värde större än 0"
+
+#: src/DragBox.vala:280
+msgid "Error creating solution results"
+msgstr "Det gick inte att skapa beräkningsresultaten"
+
+#: src/DragBox.vala:312
+msgid "Cannot export an empty drag solution"
+msgstr "Det går inte att exportera en tom luftmotståndsberäkning"
+
+#. Create a save as dialog
+#: src/DragBox.vala:317
+msgid "Save As"
+msgstr "Spara som"
+
+#: src/DragBox.vala:320
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: src/DragBox.vala:322
+msgid "Save"
+msgstr "Spara"
+
+#: src/DragBox.vala:355
+msgid "Failed to overwrite existing file"
+msgstr "Det gick inte att skriva över den befintliga filen"
+
+#: src/DragBox.vala:365
+msgid "Error selecting file to save as"
+msgstr "Det gick inte att välja filen som ska sparas"
+
+#: src/DragBox.vala:380
+#, c-format
+msgid "<b>Drag Coefficient:</b> %.2f"
+msgstr "<b>Luftmotståndskoefficient:</b> %.2f"
+
+#: src/DragBox.vala:380
+#, c-format
+msgid "<b>Projectile Weight:</b> %.2f"
+msgstr "<b>Projektilvikt:</b> %.2f"
+
+#: src/DragBox.vala:382
+#, c-format
+msgid "<b>Initial Velocity:</b> %.2f ft/s"
+msgstr "<b>Utgångshastighet:</b> %.2f ft/s"
+
+#: src/DragBox.vala:382
+#, c-format
+msgid "<b>Zero Range:</b> %.2f yards"
+msgstr "<b>Inskjutningsavstånd:</b> %.2f yards"
+
+#: src/DragBox.vala:382
+#, c-format
+msgid "<b>Shooting Angle:</b> %.2f degress"
+msgstr "<b>Skjutvinkel:</b> %.2f grader"
+
+#: src/DragBox.vala:384
+#, c-format
+msgid "<b>Wind Velocity:</b> %.2f mph"
+msgstr "<b>Vindhastighet:</b> %.2f mph"
+
+#: src/DragBox.vala:384
+#, c-format
+msgid "<b>Wind Direction:</b> %.2f degress"
+msgstr "<b>Vindriktning:</b> %.2f grader"
+
+#: src/DragBox.vala:386
+#, c-format
+msgid "<b>Altitude:</b> %.2f ft"
+msgstr "<b>Höjd över havet:</b> %.2f ft"
+
+#: src/DragBox.vala:386
+#, c-format
+msgid "<b>Barometer:</b> %2f in-Hg"
+msgstr "<b>Lufttryck:</b> %2f in-Hg"
+
+#: src/DragBox.vala:386
+#, c-format
+msgid "<b>Temperature:</b> %2f F"
+msgstr "<b>Temperatur:</b> %2f °F"
+
+#: src/DragBox.vala:386
+#, c-format
+msgid "<b>Relative Humidity:</b> %.2F%%"
+msgstr "<b>Relativ luftfuktighet:</b> %.2F%%"
+
+#: src/DragBox.vala:391
+msgid "<b>Range (yards)</b>"
+msgstr "<b>Avstånd (yards)</b>"
+
+#: src/DragBox.vala:392
+msgid "<b>Drop (inches)</b>"
+msgstr "<b>Kulfall (tum)</b>"
+
+#: src/DragBox.vala:393
+msgid "<b>Drop (MOA)</b>"
+msgstr "<b>Kulfall (MOA)</b>"
+
+#: src/DragBox.vala:394
+msgid "<b>Velocity (ft/s)</b>"
+msgstr "<b>Hastighet (ft/s)</b>"
+
+#: src/DragBox.vala:395
+msgid "<b>Energy (ft-lb)</b>"
+msgstr "<b>Energi (ft-lb)</b>"
+
+#: src/DragBox.vala:396
+msgid "<b>Winddrift (inches)</b>"
+msgstr "<b>Vindavdrift (tum)</b>"
+
+#: src/DragBox.vala:397
+msgid "<b>Windage (MOA)</b>"
+msgstr "<b>Vindavdrift (MOA)</b>"
+
+#: src/DragBox.vala:398
+msgid "<b>Time (s)</b>"
+msgstr "<b>Tid (s)</b>"
+
+#: src/DragBox.vala:425
+msgid "Error creating HTML output"
+msgstr "Det gick inte att skapa HTML-utdata"
+
+#: src/LogViewerDialog.vala:50
+msgid "Date/Time"
+msgstr "Datum/tid"
+
+#: src/LogViewerDialog.vala:51
+msgid "Log Level"
+msgstr "Loggnivå"
+
+#: src/LogViewerDialog.vala:52
+msgid "Message"
+msgstr "Meddelande"
+
+#: src/LogViewerDialog.vala:111
+msgid "Reading log file "
+msgstr "Läser loggfilen "
+
+#: src/PbrDialog.vala:103
+msgid "Vital Zone size is required to calculate PBR"
+msgstr "Storleken på träffområdet krävs för att beräkna PBR"
+
+#: src/PbrDialog.vala:113
+#, c-format
+msgid "Near Zero: %.2f yards\n"
+msgstr "Närmaste inskjutningsavstånd: %.2f yards\n"
+
+#: src/PbrDialog.vala:114
+#, c-format
+msgid "Far Zero: %.2f yards\n"
+msgstr "Bortre inskjutningsavstånd: %.2f yards\n"
+
+#: src/PbrDialog.vala:115
+#, c-format
+msgid "Minimum PBR: %.2f yards\n"
+msgstr "Minsta PBR: %.2f yards\n"
+
+#: src/PbrDialog.vala:116
+#, c-format
+msgid ""
+"Maximum PBR: %.2f yards\n"
+"\n"
+msgstr ""
+"Största PBR: %.2f yards\n"
+"\n"
+
+#: src/PbrDialog.vala:117
+#, c-format
+msgid "Sight-in at 100 yards: %.2f\" high"
+msgstr "Inskjutning på 100 yards: %.2f\" högt"
+
+#: src/PreferencesWindow.vala:68
+msgid "Choose save location"
+msgstr "Välj lagringsplats"
+
+#: src/PreferencesWindow.vala:70
+msgid "_Cancel"
+msgstr "_Avbryt"
+
+#: src/PreferencesWindow.vala:71
+msgid "_Select"
+msgstr "_Välj"
+
+#: ui/drag.glade:64
+msgid "Name:"
+msgstr "Namn:"
+
+#: ui/drag.glade:104
+msgid "Solve"
+msgstr "Beräkna"
+
+#: ui/drag.glade:120 ui/pbr.glade:53 ui/stability.glade:188 ui/twist.glade:330
+msgid "Reset"
+msgstr "Återställ"
+
+#: ui/drag.glade:133
+msgid "Example"
+msgstr "Exempel"
+
+#: ui/drag.glade:199
+msgid "Projectile Weight (grains)"
+msgstr "Projektilvikt (grain)"
+
+#: ui/drag.glade:280
+msgid ""
+"0 = headwind\n"
+"90 = right to left\n"
+"180 = tailwind\n"
+"270/-90 = left to right"
+msgstr ""
+"0 = motvind\n"
+"90 = från höger till vänster\n"
+"180 = medvind\n"
+"270/-90 = från vänster till höger"
+
+#: ui/drag.glade:299 ui/pbr.glade:141
+msgid "Initial Velocity (ft/s)"
+msgstr "Utgångshastighet (ft/s)"
+
+#: ui/drag.glade:311
+msgid "Zero Range (yards)"
+msgstr "Inskjutningsavstånd (yards)"
+
+#: ui/drag.glade:323
+msgid "Sight Height Over Bore (in)"
+msgstr "Siktets höjd över loppet (tum)"
+
+#: ui/drag.glade:337
+msgid "Shooting Angle (deg)"
+msgstr "Skjutvinkel (grader)"
+
+#: ui/drag.glade:349
+msgid "Wind Velocity (mph)"
+msgstr "Vindhastighet (mph)"
+
+#: ui/drag.glade:361
+msgid "Wind Angle (0-360 deg)"
+msgstr "Vindvinkel (0–360 grader)"
+
+#: ui/drag.glade:373 ui/pbr.glade:153
+msgid "Drag Coefficient"
+msgstr "Luftmotståndskoefficient"
+
+#: ui/drag.glade:460
+msgid "Altitude (ft)"
+msgstr "Höjd över havet (ft)"
+
+#: ui/drag.glade:472
+msgid "Temperature (F)"
+msgstr "Temperatur (°F)"
+
+#: ui/drag.glade:484
+msgid "Barometric Pressure (Hg)"
+msgstr "Lufttryck (in-Hg)"
+
+#: ui/drag.glade:496
+msgid "Relative Humidity (%)"
+msgstr "Relativ luftfuktighet (%)"
+
+#: ui/drag.glade:619 ui/pbr.glade:219
+msgid "Drag Function"
+msgstr "Luftmotståndsfunktion"
+
+#: ui/drag.glade:690
+msgid "Step Size"
+msgstr "Steglängd"
+
+#: ui/drag.glade:702
+msgid "Export Results"
+msgstr "Exportera resultat"
+
+#: ui/drag.glade:716
+msgid "Calculate PBR"
+msgstr "Beräkna PBR"
+
+#: ui/drag.glade:742
+msgid "Enable Atmospheric Corrections"
+msgstr "Aktivera atmosfärskorrigering"
+
+#: ui/logviewer.glade:7
+msgid "Log Viewer"
+msgstr "Loggvisare"
+
+#: ui/logviewer.glade:14
+msgid "Refresh"
+msgstr "Uppdatera"
+
+#: ui/logviewer.glade:23
+msgid "Clear"
+msgstr "Töm"
+
+#: ui/pbr.glade:34
+msgid "Point Blank Range (PBR)"
+msgstr "Point Blank Range (PBR)"
+
+#: ui/pbr.glade:40 ui/stability.glade:213 ui/twist.glade:383
+msgid "Calculate"
+msgstr "Beräkna"
+
+#: ui/pbr.glade:117
+msgid "Vital Zone Size (inches)"
+msgstr "Träffområdets storlek (tum)"
+
+#: ui/pbr.glade:129
+msgid "Sight Height (inches)"
+msgstr "Siktets höjd (tum)"
+
+#: ui/preferences.glade:33 ui/menu.ui:7
+msgid "Preferences"
+msgstr "Inställningar"
+
+#: ui/preferences.glade:54
+msgid "Directories"
+msgstr "Kataloger"
+
+#: ui/preferences.glade:70
+msgid "Save Directory"
+msgstr "Lagringskatalog"
+
+#: ui/preferences.glade:91
+msgid "Browse"
+msgstr "Bläddra"
+
+#: ui/stability.glade:107 ui/twist.glade:102 ui/twist.glade:249
+msgid "Diameter"
+msgstr "Diameter"
+
+#: ui/stability.glade:119 ui/twist.glade:115 ui/twist.glade:261
+msgid "Length"
+msgstr "Längd"
+
+#: ui/stability.glade:131 ui/twist.glade:273
+msgid "Mass"
+msgstr "Massa"
+
+#: ui/stability.glade:143 ui/twist.glade:285
+msgid "Safe Value"
+msgstr "Säkerhetsvärde"
+
+#: ui/stability.glade:162
+msgid "Miller Stability"
+msgstr "Miller-stabilitet"
+
+#: ui/twist.glade:127
+msgid "Specific Gravity"
+msgstr "Relativ densitet"
+
+#: ui/twist.glade:169
+msgid "Greenhill Twist"
+msgstr "Greenhills räffelstigning"
+
+#: ui/twist.glade:303
+msgid "Miller Twist Rule"
+msgstr "Millers regel för räffelstigning"
+
+#: ui/twist.glade:355
+msgid "Greenhill"
+msgstr "Greenhill"
+
+#: ui/twist.glade:369
+msgid "Miller"
+msgstr "Miller"
+
+#: ui/menu.ui:11
+msgid "View Log"
+msgstr "Visa logg"
+
+#: ui/menu.ui:17
+msgid "Help"
+msgstr "Hjälp"
+
+#: ui/menu.ui:22
+msgid "About"
+msgstr "Om"
+
+#: ui/menu.ui:26
+msgid "Quit"
+msgstr "Avsluta"
+
+#: data/balistica.appdata.xml.in:7 data/balistica.desktop.in:8
+msgid "balistica"
+msgstr "balistica"
+
+#: data/balistica.appdata.xml.in:8 data/balistica.desktop.in:4
+msgid "External ballistics software"
+msgstr "Programvara för yttre ballistik"
+
+#: data/balistica.appdata.xml.in:10
+msgid ""
+"balística is a basic ballistics calculator for the Gnome Desktop "
+"Environment. It provides the ability to calculate the standard drag "
+"functions (G1-G8) along with other minor ballistics related calculations "
+"like the Greenhill Formula and the Miller Twist Rule."
+msgstr ""
+"balística är en enkel ballistikkalkylator för skrivbordsmiljön GNOME. Den "
+"kan beräkna standardfunktionerna för luftmotstånd (G1–G8) samt andra "
+"ballistiska värden, till exempel enligt Greenhills formel och Millers regel "
+"för räffelstigning."
+
+#: data/balistica.appdata.xml.in:16
+msgid "balística’s features include:"
+msgstr "balísticas funktioner omfattar:"
+
+#: data/balistica.appdata.xml.in:18
+msgid "Calculate a round's drag using the G1-G8 drag models"
+msgstr "Beräkna en kulas luftmotstånd med luftmotståndsmodellerna G1–G8"
+
+#: data/balistica.appdata.xml.in:19
+msgid "Compute a bullet's twist rate using Greenhill or Miller"
+msgstr "Beräkna en kulas räffelstigning enligt Greenhill eller Miller"
+
+#: data/balistica.appdata.xml.in:20
+msgid "Compute a round's Point Blank Range (PBR)"
+msgstr "Beräkna kulans Point Blank Range (PBR)"
+
+#: data/balistica.desktop.in:3
+msgid "balística"
+msgstr "balística"
+
+#: data/balistica.desktop.in:6
+msgid "External ballistics calculator"
+msgstr "Ballistikkalkylator för yttre ballistik"
+
+#: data/balistica.desktop.in:7
+msgid "ballistics"
+msgstr "ballistik"
